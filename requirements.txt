@@ -1,0 +1,7 @@
+pdfplumber>=0.11
+anthropic>=0.40
+# OCR fallback (optional at runtime; only needed for scanned PDFs)
+pytesseract>=0.3.10
+pdf2image>=1.17
+# dev
+pytest>=8.0
